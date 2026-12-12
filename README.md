@@ -67,7 +67,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| 🖥️ [**Portfolio**](https://davidxap.github.io/portfolio/) | Interactive portfolio presented as a Linux-style desktop of Manizales: six places, arcade minigames, eight themes, EN/ES. Also the one-page direct view. | Next.js · React · TypeScript · Tailwind |
+| 🖥️ [**Portfolio**](https://davidarroyave.pages.dev/) | Interactive portfolio presented as a Linux-style desktop of Manizales: six places, arcade minigames, eight themes, EN/ES. Also the one-page direct view. | Next.js · React · TypeScript · Tailwind |
 | 🃏 [**TCG Store**](https://tcg-store-sage.vercel.app) | Ecommerce platform for trading cards, with live catalog and admin panel. Live demo. | Next.js · TypeScript · Supabase · Tailwind |
 | 🎨 [**omarchy-zen**](https://github.com/Davidxap/omarchy-zen) | Plugin that syncs the Omarchy system theme into the Zen browser. | Shell · CSS |
 | ⚽ Skorify | Sports prediction app built with the AWS User Group Manizales. | React · Next.js |
